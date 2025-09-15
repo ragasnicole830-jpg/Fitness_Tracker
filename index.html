@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+
+//part 1
+        function StartWorkout() {
+            console.log("Workout started!");
+        }
+
+        function calculateSteps() {
+            let morning = 2500;
+            let evening = 3000;
+            let totalSteps = morning + evening;
+            console.log("The total steps taken today are: " + totalSteps);
+        }
+
+        StartWorkout();
+        calculateSteps();
+
+//part 2
+
+        function logWorkout(Activity, Duration) {
+            console.log("You did " + Activity + " for " + Duration + " minutes.");
+
+        }
+
+        logWorkout("running", 30);
+        logWorkout("cycling", 45);
+        logWorkout("swimming", 60);
+
+//part 3
+        function caloriesBurned(minutes) {
+            return minutes * 5;
+
+        }
+
+        let burned = caloriesBurned();
+        console.log("Calories burned: " + burned);
+
+        function isGoalMet(steps) {
+            if (steps >= 10000) {
+                return true;
+            }
+            else {
+                return false;
+            }
+        }
+
+        console.log(isGoalMet(12000));
+        console.log(isGoalMet(8000));
+
+//part 4
+        function multiplyCalories(rate, minutes) {
+            return rate * minutes;
+        }
+
+        function dailyCalories(rate, minutes) {
+            let total = multiplyCalories(rate, minutes);
+            return total + 50;
+            
+        }
+
+        let totalCalories = dailyCalories(8, 30);
+        console.log(totalCalories);
+
+//part 5
+        let program = "Fitness Tracker";
+
+        function printProgram() {
+            console.log(program);
+
+        let workoutType = "Cardio";
+        console.log(workoutType);
+
+        }
+        printProgram();
+
+         //ang scope sa sulod sa function kay dili ma-access sa gawas sa function kung wala siya gi-declare within the function
+
+
+//part 6
+        console.log("Hosting fitness-ralated variable");
+        console.log("jogging");
+
+        var exercise = "jogging";
+    </script>
+</body>
+</html>
